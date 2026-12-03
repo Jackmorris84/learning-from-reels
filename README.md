@@ -36,3 +36,6 @@ Die ausführliche Anleitung steht in `learning-from-reels/assets/Anleitung-Aus-R
 - `learning-from-reels/scripts/`: `reels_lernen.py` (macht alles), `start.bat` (Windows), `start.command` (Mac)
 - `learning-from-reels/assets/`: Vorlage für die Wissensdatei und die Anleitung als PDF
 - `learning-from-reels.skill`: dasselbe als installierbare Datei (nach Änderungen neu packen)
+
+## Lizenz
+MIT, siehe `LICENSE`.
